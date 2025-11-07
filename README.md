@@ -2,6 +2,10 @@
 
 A comprehensive Model Context Protocol (MCP) server for Obsidian vault operations, optimized for **Zettelkasten note creation workflows**. Works with any LLM that supports MCP (Claude, Perplexity, etc.).
 
+<a href="https://glama.ai/mcp/servers/@Shepherd-Creative/obsidian-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@Shepherd-Creative/obsidian-mcp/badge" alt="Obsidian Server MCP server" />
+</a>
+
 ## Overview
 
 This MCP server connects to the [Obsidian Local REST API plugin](https://github.com/coddingtonbear/obsidian-local-rest-api) and provides 12 powerful tools for:
